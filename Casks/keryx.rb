@@ -1,6 +1,6 @@
 cask "keryx" do
-  version "0.1.13"
-  sha256 "464c811ef83380602d887143abce27f33582fb09188bd186d39acbfae6aa5bac"
+  version "0.1.14"
+  sha256 "7aa75cc9098898df5203251282ef42a86fed9e739b681ce54df2d39f8d1a0f55"
 
   url "https://github.com/prietus/keryx/releases/download/v#{version}/Keryx-v#{version}-macOS.zip"
   name "Keryx"
