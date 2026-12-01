@@ -1,6 +1,6 @@
 cask "borgmac" do
-  version "1.7.2"
-  sha256 "643aa3c7eac794aec0b085a26bf5ca3636b608fbe5dbecbda88cc685463b6e60"
+  version "1.8.0"
+  sha256 "4cf7d339553b5e1f43e2483296d549d35e781f08c8c0f127279d577c47e1a73b"
 
   url "https://github.com/prietus/borgmac/releases/download/v#{version}/BorgMac-#{version}.zip"
   name "BorgMac"
