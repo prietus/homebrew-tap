@@ -12,15 +12,15 @@ class Mopytui < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/prietus/mopytui/releases/download/v0.2.8/mopytui-macos-arm64.tar.gz"
-      sha256 "732828e7a16ed4acaf6aaef47f835af7a0900b079544dfebc5b596b7d321fbca"
+      url "https://github.com/prietus/mopytui/releases/download/v0.2.9/mopytui-macos-arm64.tar.gz"
+      sha256 "39c945f63c2472c9515a17e09af9a34098215c8dd3bc6babce5d54aa8c89bab8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/prietus/mopytui/releases/download/v0.2.8/mopytui-linux-x86_64.tar.gz"
-      sha256 "3d133ab907346f1e95dc57dd054d671f9df04b3e5dcedc0bfb45721ee694da74"
+      url "https://github.com/prietus/mopytui/releases/download/v0.2.9/mopytui-linux-x86_64.tar.gz"
+      sha256 "682b0dcc2828662abb43a27cd6649d11d25dfd9e9e8657f3708fff6b83bde565"
     end
   end
 
