@@ -1,6 +1,6 @@
 cask "irkt" do
-  version "0.3.21"
-  sha256 "3081952ae8bae07f2c0ebf3206208e8ac68c8cd95ebe7510b79af7dee7fa6349"
+  version "0.3.22"
+  sha256 "dca32e15351b90bf856f0f25968e62a118a25fd876f0b939c37babbe7a355b4f"
 
   url "https://github.com/prietus/irkt/releases/download/v#{version}/irkt-v#{version}-macos-arm64.zip"
   name "irkt"
