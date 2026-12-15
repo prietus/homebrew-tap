@@ -72,3 +72,17 @@ brew uninstall --cask --zap yggapp   # also removes its settings and saved peers
 ```
 
 macOS 14 (Sonoma) or newer, Apple Silicon or Intel. Signed with a Developer ID and notarized. On first launch macOS asks you to allow its network extension in System Settings → General → Login Items & Extensions. To remove the extension completely, move YggApp to the Trash from Finder before uninstalling. Each YggApp release updates this cask automatically.
+
+---
+
+# SoulseekProto
+
+[SoulseekProto](https://github.com/prietus/SoulseekProto) is a native Soulseek client for macOS.
+
+```sh
+brew install --cask prietus/tap/soulseekproto
+brew upgrade --cask soulseekproto
+brew uninstall --cask --zap soulseekproto   # also removes its settings, chats and transfer history, not your music
+```
+
+macOS 14 (Sonoma) or newer, Apple Silicon or Intel. Signed with a Developer ID and notarized.
